@@ -28,3 +28,7 @@ Connect Firebase (or another backend), implement server-enforced authentication 
 
 ## Branding
 Footer and brand identity: **POWERED BY NYM TECH**
+
+
+## Demo inventory
+The storefront includes 52 sample products across Fashion (10), Shoes (10), Gadgets (8), Electronics (8), Beauty (8), and Accessories (8). Existing browser demo data is migrated once to add the new sample items while retaining existing product edits.
