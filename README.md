@@ -7,7 +7,8 @@ Premium minimal multi-category e-commerce demonstration.
 ## Features
 - Responsive storefront and multi-page navigation
 - Product catalogue across Fashion, Shoes, Gadgets, Electronics, Beauty and Accessories
-- Product detail pages with size, colour and quantity selection
+- Product detail pages with size, colour, quantity selection and optional multi-image gallery
+- Admin product editor accepts additional distinct gallery image URLs (comma separated)
 - Search, category filter and sorting
 - Wishlist and shopping cart using browser LocalStorage
 - Demo checkout and order confirmation
@@ -32,3 +33,20 @@ Footer and brand identity: **POWERED BY NYM TECH**
 
 ## Demo inventory
 The storefront includes 52 sample products across Fashion (10), Shoes (10), Gadgets (8), Electronics (8), Beauty (8), and Accessories (8). Existing browser demo data is migrated once to add the new sample items while retaining existing product edits.
+
+
+## Latest storefront refinements
+- 52 sample products across six categories (seeded by the storefront script).
+- Photo-based category tiles, header search, featured and popular product sections.
+- Sample review cards, trust-information strip and visual payment-brand row.
+- Reviews, payment methods and trust statements are explicitly labelled as demo/sample content; no real payment gateway or verified customer reviews are connected.
+- Header search submits to the Shop page and filters product names and category names.
+
+After uploading the updated files, refresh the site. If an older cached version remains, clear the browser site data or wait for the service-worker cache to update.
+
+## Final storefront fixes
+- Free shipping for subtotals of ৳5,000 or more; ৳80 otherwise, consistently applied in cart, checkout and saved demo orders.
+- Wishlist heart and detail-page button update immediately without a reload.
+- Subscribe form shows ‘Thanks for subscribing!’ (demo only; no mailing list is connected).
+- Product gallery supports multiple distinct image URLs through an optional `gallery` array; products without extra image URLs display a single image cleanly.
+- Service-worker cache version updated so deployed browsers can receive the latest assets.
